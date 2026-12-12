@@ -11,7 +11,7 @@ language: 'Chinese'
 
 ## 代码架构
 
-![](https://ardupilot.org/dev/_images/ArduPilot_HighLevelArchecture.png)
+![](https://ardupilot.org/dev/_images/ArduPilot_HighLevelArchitecture.png)
 
 ## `AP_HAL`
 
